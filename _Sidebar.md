@@ -8,6 +8,7 @@
 6. [Groceries, meal plan and folders](Groceries-meal-plan-and-folders)
 7. [People](People)
 8. [Storage](Storage)
-9. [Logs and troubleshooting](Logs-and-troubleshooting)
+9. [Backups](Backups)
+10. [Logs and troubleshooting](Logs-and-troubleshooting)
 
 [Download the app](https://github.com/ICHlMOKU/dishstash/releases/latest) · [Changelog](https://github.com/ICHlMOKU/dishstash/blob/main/CHANGELOG.md)
