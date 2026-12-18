@@ -1,19 +1,19 @@
-The first account on a server is the **admin**. Only the admin sees Settings → **People on this server** and Settings → Smart import.
+The first account on a server is the **admin**. Only the admin sees Settings → **People on this server** and Settings → **Storage**, and sets up the server's AIs in Settings → Smart import.
 
 - **Add a person:** **Add person**, then their name, a username and a password (at least 6 characters). Send them those and your server's address; they install the app, connect and sign in.
 - **Each person's recipes are their own.** The admin sees how many recipes each person has, not the recipes. Share a folder or a grocery list to cook together.
 - **⋮ next to a person:** **Set limits**, **Set a new password** (they're signed out on their phones and sign in with the new one) or **Delete account**. You can't delete your own account.
 - **Invite links:** sharing a folder or a list makes an invite link. Someone without an account can open it, make their own account on your server, and join straight away. No one can make an account without an invite or the admin.
 
-## The AI is shared
+## The AI
 
-Everyone on the server uses the AI the admin set up in Smart import, with the admin's keys. Only the admin can see or change the AI, its keys and its order.
+By default everyone on the server uses the AI the admin set up in Smart import, with the admin's keys. Only the admin can see or change those AIs, their keys and their order. The admin can turn off **Share my AI with everyone**, and anyone can use **their own keys** instead ([how](Smart-import#your-own-keys)).
 
 ## Limits
 
 Tap a person (or ⋮ → **Set limits**) to set two limits for them. Leave a box empty for no limit. Nobody has a limit until you set one, and the admin is never limited.
 
-- **AI uses per day.** One use is one recipe read by the AI (listening to its video included), one nutrition estimate (also the one that weighs ingredients for grams or ounces, once per recipe) or one **Make it cheaper**. When the day's uses are gone, their recipes are still saved but read without AI, and the import says so; nutrition and Make it cheaper say the limit is used up. The count starts again at midnight, server time.
+- **AI uses per day** (only for the admin's AI: someone on their own keys isn't limited, and People shows "(own keys)"). One use is one recipe read by the AI (listening to its video included), one nutrition estimate (also the one that weighs ingredients for grams or ounces, once per recipe) or one **Make it cheaper**. When the day's uses are gone, their recipes are still saved but read without AI, and the import says so; nutrition and Make it cheaper say the limit is used up. The count starts again at midnight, server time.
 - **Storage in GB** (for example `1` or `0.5`). It counts their recipe videos and photos. When it's full, new recipes are still saved, without their video, and the import says so.
 - **No limits** in the same sheet takes both off.
 
