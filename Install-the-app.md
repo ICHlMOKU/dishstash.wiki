@@ -12,6 +12,9 @@ On your Android phone, open the [Releases page](https://github.com/ICHlMOKU/dish
    - *Something answered …, but it isn't Dishstash*: the port or the domain points at another app.
    - *… works, but the server behind it didn't answer (error 502/530…)*: your tunnel or proxy is up but can't reach the container.
 3. Tap **Connect**. On a new server, make the first account: it becomes the **admin**. On a server that already has people, sign in.
+4. Signing in with a password the admin made for you (a new account, or a reset)? The app asks you to choose your own first.
+
+**Giving the app to a friend:** add them in Settings → People with a username and a password, then send them the app, your server's address and those two. They connect, sign in, and choose their own password. Or share a folder or a grocery list with them: the invite link lets them make their own account.
 
 To switch servers later: Settings → **Use a different server**.
 
@@ -20,3 +23,5 @@ To switch servers later: Settings → **Use a different server**.
 ## Update the app
 
 Download the newer APK from the Releases page and install it over the old one. Your recipes are on the server, so nothing is lost. Settings → About shows the app's version.
+
+**Deleted the app, or a new phone?** Install it, connect to the same server and sign in: your recipes, folders, lists and settings (such as units) are all on the server and come straight back. To keep a copy of your own as well, see [Backups](Backups).
