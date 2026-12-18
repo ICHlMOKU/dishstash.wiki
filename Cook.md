@@ -8,13 +8,13 @@ The photo or video, the source (tap to open the original), times, then three tab
 
 ## Units
 
-Settings → **Units**:
+The switch under the servings on the recipe page, **As written · Metric · US**, changes the amounts straight away. The same choice is in Settings → **Units**, and it is kept for every recipe.
 
 - **As written**: amounts stay the way the recipe wrote them.
 - **Metric**: grams, kilograms, millilitres and litres, °C.
-- **US**: ounces, pounds, cups and spoons, °F.
+- **US**: ounces and pounds (fluid ounces for liquids), °F.
 
-Weights and liquids convert directly. Cups and spoons of common ingredients (flour, sugar, butter, rice, oils, milk, spices and more) become grams and back; anything else becomes grams when the nutrition estimate has weighed it, otherwise spoons stay spoons. Oven temperatures in the steps switch between °C and °F. Only what you see changes: the saved recipe keeps its own words, and it works with the servings buttons and in cooking mode.
+Weights and liquids convert directly. Cups and spoons of common ingredients (flour, sugar, butter, rice, oils, milk, spices and more) become grams or ounces; anything else is weighed by the AI the first time you switch (once per recipe, while the page says it's weighing), and spoons of things that can't be weighed stay spoons. Persian and Arabic amounts (ق‌غ, ق‌چ, پیمانه, گرم …) convert too, in the recipe's own digits. Oven temperatures in the steps switch between °C and °F. Only what you see changes: the saved recipe keeps its own words, and it works with the servings buttons and in cooking mode.
 
 ## Cooking mode
 
