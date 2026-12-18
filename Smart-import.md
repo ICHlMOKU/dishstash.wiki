@@ -19,15 +19,15 @@ Paste the key (or Ollama's address) and tap **Test**. Green means it answered: i
 
 The small, cheap models (Gemini Flash, GPT mini, Claude Haiku) are good at reading recipes; each import costs a fraction of a cent.
 
-## Share my AI with everyone
+## Who may use your AI
 
-The admin's switch at the top of Smart import. **On** (the default): everyone on the server uses these AIs with the admin's keys, within the daily limits set in [People](People#limits). **Off**: people need their own keys; without them, their recipes are still saved but read without AI, and the import says why.
+Everyone on the server uses the admin's AIs, with the admin's keys, unless the admin turns **Can use my AI** off for that person in [People](People#limits). Then their recipes are still saved but read without AI, and the import says why, until they add their own keys.
 
 ## Your own keys
 
 Anyone who isn't the admin sees two choices at the top of Smart import:
 
-- **Server's AI**: recipes are read by the AI the admin set up. There's nothing to set.
+- **Server's AI**: recipes are read by the AI the admin set up. There's nothing to set. If the admin turned it off for you, this says so.
 - **My own keys**: the same cards as above (Gemini, ChatGPT, Claude, Ollama, with the Test button and the order), but with your own keys. You pay your AI yourself, and the admin's daily AI limit doesn't apply. Your keys are kept on the server, apart from the admin's, and only you can change them.
 
 Your own Ollama has to be reachable over the internet (for example through a Cloudflare tunnel): the server never calls addresses on its own home network, such as `192.168…`, for someone else.
