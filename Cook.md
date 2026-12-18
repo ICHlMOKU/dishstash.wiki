@@ -8,7 +8,7 @@ The photo or video, the source (tap to open the original), times, then three tab
 
 ## Units
 
-The switch under the servings on the recipe page, **As written · Metric · US**, changes the amounts straight away. The same choice is in Settings → **Units**, and it is kept for every recipe.
+The switch under the servings on the recipe page, **As written · Metric · US**, changes the amounts straight away. The same choice is in Settings → **Units**. It is kept for every recipe, and with your account, so a new phone gets it back.
 
 - **As written**: amounts stay the way the recipe wrote them.
 - **Metric**: grams, kilograms, millilitres and litres, °C.
