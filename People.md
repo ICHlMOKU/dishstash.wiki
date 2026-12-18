@@ -1,9 +1,9 @@
-The first account on a server is the **admin**. Only the admin sees Settings → **People on this server** and Settings → **Storage**, and sets up the server's AIs in Settings → Smart import.
+The first account on a server is the **admin**. Only the admin sees Settings → **People on this server**, **Storage** and **Backups**, and sets up the server's AIs in Settings → Smart import.
 
-- **Add a person:** **Add person**, then their name, a username and a password (at least 6 characters). Send them those and your server's address; they install the app, connect and sign in.
+- **Add a person:** **Add person**, then their name, a username and a password (at least 6 characters). Send them those and your server's address; they install the app, connect and sign in. At that first sign-in the app asks them to choose their own password.
 - **Each person's recipes are their own.** The admin sees how many recipes each person has, not the recipes. Share a folder or a grocery list to cook together.
-- **⋮ next to a person:** **Set limits**, **Set a new password** (they're signed out on their phones and sign in with the new one) or **Delete account** (their photos and videos go with it). You can't delete your own account.
-- **Invite links:** sharing a folder or a list makes an invite link. Someone without an account can open it, make their own account on your server, and join straight away. No one can make an account without an invite or the admin.
+- **⋮ next to a person:** **Set limits**, **Set a new password** (they're signed out on their phones, sign in with the new one and then choose their own) or **Delete account** (their photos and videos go with it). You can't delete your own account.
+- **Invite links:** sharing a folder or a list makes an invite link. Someone without an account can open it, make their own account on your server (with their own password), and join straight away. No one can make an account without an invite or the admin.
 
 ## The AI
 
