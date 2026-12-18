@@ -1,6 +1,6 @@
 **Dishstash works best with an AI switched on.** Smart import uses it to turn messy captions, spoken videos, pasted text and scanned pages in any language into clean recipes, to work out nutrition, and to suggest cheaper ingredients. Without any AI, Dishstash still reads recipe websites and well-laid-out captions, but recipes that are only spoken in the video, or written loosely, come out incomplete.
 
-Settings → **Smart import** (the admin's settings).
+Settings → **Smart import**. The admin sets up the server's AIs here; everyone else chooses whose AI reads their recipes ([below](#your-own-keys)).
 
 ## Choose your AIs
 
@@ -18,6 +18,19 @@ Paste the key (or Ollama's address) and tap **Test**. Green means it answered: i
 **Several at once:** the top card that is on is asked first; if it fails, the next one takes over. Drag a card by its handle (⠿) to change the order.
 
 The small, cheap models (Gemini Flash, GPT mini, Claude Haiku) are good at reading recipes; each import costs a fraction of a cent.
+
+## Share my AI with everyone
+
+The admin's switch at the top of Smart import. **On** (the default): everyone on the server uses these AIs with the admin's keys, within the daily limits set in [People](People#limits). **Off**: people need their own keys; without them, their recipes are still saved but read without AI, and the import says why.
+
+## Your own keys
+
+Anyone who isn't the admin sees two choices at the top of Smart import:
+
+- **Server's AI**: recipes are read by the AI the admin set up. There's nothing to set.
+- **My own keys**: the same cards as above (Gemini, ChatGPT, Claude, Ollama, with the Test button and the order), but with your own keys. You pay your AI yourself, and the admin's daily AI limit doesn't apply. Your keys are kept on the server, apart from the admin's, and only you can change them.
+
+Your own Ollama has to be reachable over the internet (for example through a Cloudflare tunnel): the server never calls addresses on its own home network, such as `192.168…`, for someone else.
 
 ## Listen to videos
 
