@@ -21,6 +21,10 @@ The post's video is saved on your server and plays at the top of the recipe. Wit
 
 Most public posts work without signing in. Instagram often needs a sign-in to hand over the video. Settings → **Smart import** → Instagram, TikTok, Facebook → **Sign in**: you sign in on the site's own page inside the app; your password goes only to them, and the server keeps the sign-in so it can download videos as you. Facebook reels and videos work without signing in.
 
+**Each person's sign-ins are their own**: your imports use yours, and nobody else's imports ever do. Someone without their own sign-in imports public posts only, unless the admin switches on **Let others use my sign-ins** (Smart import); then their import uses the admin's and says so ("Read with Sam's Instagram sign-in").
+
+**Limits:** up to 6 photos of 25 MB each per scan, and up to 5 imports waiting at a time per person ("You have 5 imports going already" means wait for one to finish). A link to an address on a home network, such as `192.168.…`, is refused: only public web pages are imported.
+
 ## Languages
 
 - **With an AI switched on**, a recipe in any language is read, and written back in that language.
