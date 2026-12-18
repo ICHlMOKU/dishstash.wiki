@@ -20,8 +20,16 @@ To switch servers later: Settings → **Use a different server**.
 
 **Next, switch on an AI.** Dishstash works best with one: Settings → **Smart import** (see [Smart import and the AIs](Smart-import)). Without one, it reads recipe websites and well-laid-out captions only.
 
+**Plain http or https:** the app uses https unless the address is on your home network (such as `192.168.…`, `10.…` or a name without dots). It never uses plain http for an address on the internet, and under the Test result it warns when the connection isn't encrypted.
+
+**Your sign-in on the phone** is kept encrypted by Android's own key store, and stays signed in while you use the app (up to 6 months, then sign in again; 2 months unused signs you out). Settings → **Signed-in phones** lists every phone signed in to your account, and signs out any of them.
+
 ## Update the app
 
-Download the newer APK from the Releases page and install it over the old one. Your recipes are on the server, so nothing is lost. Settings → About shows the app's version.
+Download the newer APK from the Releases page and install it over the old one. Your recipes are on the server, so nothing is lost. Settings → **About Dishstash** shows the app's and the server's versions, and **What's new** lists every version and what changed in it.
+
+**Once, when you first install 1.10.0 or later:** the app is signed with its own release key instead of the old one, so Android won't install it over an older version ("App not installed"). Uninstall the old Dishstash, install the new one, connect and sign in: everything comes back from the server. After that, updates install over each other again.
+
+**For whoever builds the app (the GitHub repository's owner):** the release key is made by GitHub Actions the first time the repository has a secret called `SIGNING_PASSPHRASE` (Settings → Secrets and variables → Actions → New repository secret): a long random passphrase of at least 20 characters, also kept in your password manager. The key is kept in the repository only encrypted with it, and every build checks the APK was signed with it before publishing. Without the secret, builds are signed with a throwaway key and say so in the build.
 
 **Deleted the app, or a new phone?** Install it, connect to the same server and sign in: your recipes, folders, lists and settings (such as units) are all on the server and come straight back. To keep a copy of your own as well, see [Backups](Backups).
