@@ -36,8 +36,14 @@ Use the template in [`unraid/dishstash.xml`](https://github.com/ICHlMOKU/dishsta
 | `TZ` | Your time zone, for the meal plan's days. |
 | `OLLAMA_URL`, `OLLAMA_MODEL` | Optional. Ollama can also be set up in the app (see [Smart import](Smart-import)). |
 | `UPDATE_YTDLP` | Updates the video downloader on every start so Instagram, TikTok and Facebook keep working. Default `true`. |
+| `DISHSTASH_SETUP_CODE` | Optional. The code the app asks for when it makes the first account. Empty: the server makes one (below). |
+| `TRUSTED_PROXIES` | Optional. Which proxies may say who is really connecting, for sign-in limits. Default: this machine and the local network (`127.0.0.1`, `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`), which covers Cloudflare's tunnel and Nginx Proxy Manager. |
 
 Check it's running: open `http://<your-server>:8484/api/health` in a browser. It answers with `"app":"dishstash"` and its version.
+
+## The setup code
+
+A new server has no accounts, and the first account becomes the admin. So that it's you and not whoever reaches the server first, the server makes a **setup code** at its first start. The app asks for it when it makes the first account. Find it in the server's log (Unraid: the Dishstash container's log icon; Compose: `docker logs dishstash`), in a line starting "This server has no accounts yet", or in `setup-code.txt` in the `/data` folder. Once the admin exists, the code is gone.
 
 ## Using the app away from home
 
@@ -46,7 +52,9 @@ At home the app can use the server's local address, like `192.168.1.20:8484`. To
 - **Cloudflare Tunnel** (no open ports): point a hostname such as `recipes.yourdomain.com` at `http://<server>:8484`.
 - **Reverse proxy** (Nginx Proxy Manager, Caddy, Traefik, SWAG): forward your domain to port 8484 with HTTPS.
 
-Then use the domain in the app. Never expose Ollama to the internet; only the Dishstash server talks to it.
+Then use the domain in the app: away from home always with https. The app only allows plain `http://` for addresses on your home network, and shows a warning when it does. If only a tunnel or proxy on the same machine should reach the server, publish the port as `127.0.0.1:8484:8484`. Never expose Ollama to the internet; only the Dishstash server talks to it.
+
+**What the server opens for imports:** recipe pages, their photos and videos only from public internet addresses, never the server's own machine or your home network (a link to `192.168.…` is refused), checked at every redirect, with size and time limits.
 
 ## Updating
 
