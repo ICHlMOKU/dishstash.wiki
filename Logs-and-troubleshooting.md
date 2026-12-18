@@ -20,9 +20,15 @@ The server also writes its log to `/data/logs/dishstash.log`, and Docker shows i
 | A recipe came out with missing ingredients | Switch on an AI ([Smart import](Smart-import)), or edit the recipe. If the caption was plain and still read wrong, send the server log and the post's link. |
 | Smart import says no AI answered | Settings → Smart import → **Test** on each card. A red card says why (wrong key, out of quota, Ollama not reachable). |
 | Instagram, TikTok or Facebook stop working | Keep `UPDATE_YTDLP` on and restart the container: the downloader updates on every start. |
-| Videos fill the disk | Map `/videos` to a disk or share with room, or keep them in cloud storage ([Storage](Storage)). |
+| Videos fill the disk | Map `/videos` to a disk or share with room. |
 | "Read without AI: today's AI limit is used up" | The person's daily AI uses are gone ([People → Limits](People#limits)); it starts again at midnight. |
 | "Read without AI: the admin turned off their AI for you" | Turn **Can use my AI** back on for them in People, or they add their own keys ([Smart import](Smart-import#your-own-keys)). |
 | "Saved without its video: the storage limit is reached" | The person's storage limit is full. Raise it in People, or remove videos they don't need. |
 | "Cloud storage is full" | New videos and photos stay on the server. Raise the limit or free space ([Storage](Storage#the-limit)). |
+| "… is a private or home-network address" | The link points inside a home network; only public web pages are imported. |
+| "You have 5 imports going already" | Wait for one to finish, then try again. |
+| "That setup code isn't right" | Use the code from the server's log or `setup-code.txt` ([The setup code](Install-the-server#the-setup-code)). |
+| "Choose your own password first" | The admin made or reset your password: the app asks for your own, and nothing else works until then. |
+| "Use https:// for an address on the internet" | Plain http is only for home-network addresses. Use your https domain away from home. |
+| "App not installed" when updating to 1.10.0 or later | The app has a new signing key: uninstall the old one first ([Install the app](Install-the-app#update-the-app)). |
 | "… refused the key" under Storage | The key ID or secret key is wrong, or the key can't read and write that bucket ([Storage](Storage#connect)). |
