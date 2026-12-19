@@ -38,7 +38,7 @@ With **Listen to videos** on, the server writes down what's said in each saved v
 
 ## Nutrition
 
-On a recipe, tap the **Nutrition** pill. The AI names and weighs each ingredient, and the numbers (calories, protein, carbs, fat, fiber, sugar, sodium per serving) come from the USDA FoodData Central table built into the server. Changing the ingredients or servings clears the old numbers.
+On a recipe, tap the **Nutrition** pill. The AI names and weighs each ingredient, and the numbers (calories, protein, carbs, fat, fiber, sugar, sodium per serving) come from the USDA FoodData Central table built into the server. Editing the recipe's ingredients or servings clears the old numbers. The − and + on the recipe page don't: the card says how many servings you're cooking and the calories for all of them. Per serving stays the same, because the ingredients grow with the servings; a recipe without servings shows the whole recipe times the amount you picked. **Ingredient by ingredient** shows the amounts you're cooking, in your units.
 
 ## Make it cheaper
 
